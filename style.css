@@ -1,0 +1,98 @@
+:root {
+  font-family: "Open Sans", sans-serif;
+
+  --background-color: #f5f4f0;
+  --text-headline-color: #e1624f;
+  --text-primary-color: #1b1b1b;
+  --text-secondary-color: #333333;
+  --text-blue-color: #0c51a7;
+  --text-purple-color: #591b98;
+  --text-pink-color: #e5245e;
+  --text-orange-color: #e95e10;
+  --border-primary-color: #d9d9d9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+}
+
+li::marker {
+  color: var(--text-secondary-color);
+}
+
+body {
+  justify-content: center;
+  background-color: var(--background-color);
+}
+
+div {
+  padding: 88px 80px;
+  max-width: 1120px;
+}
+
+img {
+  border-radius: 28px;
+}
+
+h1 {
+  font-size: 36px;
+  color: var(--text-primary-color);
+}
+
+h2 {
+  font-size: 32px;
+  color: var(--text-primary-color);
+}
+
+h3 {
+  font-size: 28px;
+  color: var(--text-primary-color);
+}
+
+hr {
+  color: var(--border-primary-color);
+}
+
+.subject-title {
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: var(--text-headline-color);
+}
+
+.image-subtitle {
+  font-style: italic;
+  text-align: center;
+  color: var(--text-secondary-color);
+}
+
+.paragraph-content {
+  color: var(--text-secondary-color);
+}
+
+.good-for {
+  font-weight: bold;
+  color: var(--text-secondary-color);
+}
+
+.history {
+  font-weight: bold;
+  color: var(--text-blue-color);
+}
+
+.couples {
+  font-weight: bold;
+  color: var(--text-purple-color);
+}
+
+.family {
+  font-weight: bold;
+  color: var(--text-pink-color);
+}
+
+.budget {
+  font-weight: bold;
+  color: var(--text-orange-color);
+}
