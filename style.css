@@ -1,6 +1,7 @@
 :root {
   font-family: "Open Sans", sans-serif;
 
+  --font-family: "Open Sans", sans-serif;
   --background-color: #f5f4f0;
   --text-headline-color: #e1624f;
   --text-primary-color: #1b1b1b;
@@ -19,17 +20,17 @@
 }
 
 li::marker {
+  margin-left: 16px;
   color: var(--text-secondary-color);
+}
+
+li {
+  margin-left: 16px;
 }
 
 body {
   justify-content: center;
   background-color: var(--background-color);
-}
-
-div {
-  padding: 88px 80px;
-  max-width: 1120px;
 }
 
 img {
@@ -39,15 +40,20 @@ img {
 h1 {
   font-size: 36px;
   color: var(--text-primary-color);
+  padding-top: 8px;
+  padding-bottom: 40px;
 }
 
 h2 {
   font-size: 32px;
+  padding-top: 2px;
+  padding-bottom: 8px;
   color: var(--text-primary-color);
 }
 
 h3 {
   font-size: 28px;
+  padding-bottom: 4px;
   color: var(--text-primary-color);
 }
 
@@ -55,8 +61,27 @@ hr {
   color: var(--border-primary-color);
 }
 
+.parent {
+  padding: 88px 80px;
+  max-width: 1120px;
+  margin: auto;
+}
+
+.title-block {
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+.points-block {
+  padding-top: 20px;
+  padding-bottom: 48px;
+}
+
+.points-content {
+  padding-bottom: 24px;
+}
+
 .subject-title {
-  font-size: 16px;
   font-weight: bold;
   text-transform: uppercase;
   color: var(--text-headline-color);
@@ -65,6 +90,8 @@ hr {
 .image-subtitle {
   font-style: italic;
   text-align: center;
+  padding-top: 24px;
+  padding-bottom: 40px;
   color: var(--text-secondary-color);
 }
 
@@ -75,6 +102,11 @@ hr {
 .good-for {
   font-weight: bold;
   color: var(--text-secondary-color);
+}
+
+.footer-content {
+  padding-top: 40px;
+  text-align: center;
 }
 
 .history {
